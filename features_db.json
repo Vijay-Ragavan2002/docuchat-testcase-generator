@@ -1,0 +1,40 @@
+{
+  "Chat": {
+    "Chat Initialization": "Verify that a new chat session starts correctly, loads UI components, and is ready for user input.",
+    "Empty Queries": "Test behavior when user submits an empty or whitespace-only message.",
+    "Long Queries": "Test behavior when user submits extremely long text inputs exceeding normal limits.",
+    "Chat History Save/Edit/Delete": "Verify that chat conversations can be saved, renamed, edited, and deleted from history.",
+    "Model & Chat Type Combinations": "Test all valid and invalid combinations of AI models and chat types (Basic, Doc Review, etc.).",
+    "Document Validation": "Verify that only supported document formats are accepted and properly validated before chat.",
+    "Chunking Integrity": "Test that documents are split into correct chunks and context is preserved across chunks.",
+    "Tips & Tricks": "Verify that the Tips & Tricks section loads, displays helpful guidance, and is accessible to users.",
+    "Saved Prompts": "Test the ability to save, retrieve, and reuse prompts from the saved prompts panel.",
+    "Context Reuse & Token Limits": "Verify behavior when chat context approaches or exceeds the token limit.",
+    "Map Reduce": "Test map-reduce processing for large documents that exceed single-context window size.",
+    "Title Validation": "Verify auto-generated and manually-set chat titles behave correctly.",
+    "Regenerate Response": "Test the ability to regenerate AI responses for the same input.",
+    "Copy Button": "Verify the copy-to-clipboard functionality for AI responses.",
+    "API Logging": "Ensure all API calls are correctly logged with timestamps, tokens used, and response metadata."
+  },
+  "File Management": {
+    "User Specific File Access": "Verify that users can only access their own uploaded files, not files from other users.",
+    "Upload Supported Files": "Test upload of all supported file types (PDF, DOCX, TXT, etc.) and verify successful processing.",
+    "Unsupported/Damaged Files": "Test behavior when uploading unsupported formats or corrupted/damaged files.",
+    ".exe Validation": "Verify that executable files (.exe, .bat, .sh) are blocked from being uploaded.",
+    "File Size Limit (4GB)": "Test boundary conditions around the 4GB file size limit for uploads.",
+    "Multi-file Upload": "Test uploading multiple files simultaneously and verify all are processed correctly.",
+    "Delete File": "Verify files can be deleted and are removed from storage and the UI.",
+    "OCR API Logging": "Ensure OCR processing API calls are logged correctly with file metadata.",
+    "Map Reduce for Files": "Test map-reduce processing applied to large files during document analysis."
+  },
+  "Prompt Library": {
+    "Add Prompt": "Test adding new prompts to the prompt library with title, description, and content.",
+    "Edit Prompt": "Verify that existing prompts can be edited and changes are saved correctly.",
+    "Copy Prompt": "Test the copy functionality to duplicate prompts within the library.",
+    "Delete Prompt": "Verify that prompts can be deleted and are removed from the library permanently.",
+    "Persistence Checks": "Verify that prompts persist across sessions and after page refresh.",
+    "Special Characters": "Test prompts containing special characters, emojis, HTML tags, and SQL-like strings.",
+    "Multiline Prompts": "Verify that multiline prompts are stored and displayed with correct formatting.",
+    "Global vs User Access Validation": "Test that global prompts are accessible to all users and user-specific prompts are private."
+  }
+}
